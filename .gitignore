@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-test/
+.env
+.env.local
+.env.*.local
+.vercel/
+*.log
+__pycache__/
+.DS_Store

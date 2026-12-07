@@ -1,0 +1,22 @@
+{
+  "name": "money-os",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Money OS — カードの締め日から口座残高の見通しを出す家計ボード (Supabase + Vite + React)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:mini": "VITE_TARGET=miniapp vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  }
+}
